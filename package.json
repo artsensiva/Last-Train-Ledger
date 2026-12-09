@@ -20,6 +20,6 @@
     "url": "https://github.com/artsensiva/Last-Train-Ledger.git"
   },
   "devDependencies": {
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   }
 }
